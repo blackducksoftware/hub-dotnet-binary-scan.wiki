@@ -1,5 +1,7 @@
 The Hub .Net Binary Scanner allows you to scan .Net executables and libraries in their production environments for known vulnerabilities. It does not require access to source code, project files, or other metadata. A full installation of [Black Duck Hub](https://www.blackducksoftware.com/products/hub) is required to obtain the vulnerability report.
 
+For more implementation details, see ["How it works"](How-it-works).
+
 ## Supported Platforms
 We have tested the scanner on Windows on .Net 4.5.2 and on Mono version 4.8 on OSX.
 
@@ -29,4 +31,3 @@ If the machine containing the application to be scanned cannot reach the hub due
 ```
 scanner.exe "C:\Program Files\MyApp\App.exe" scanResult.json
 ```
-
