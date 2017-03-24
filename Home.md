@@ -28,7 +28,7 @@ If you don't have Visual Studio 2017 installed, follow the steps in the previous
 2. Run `nuget.exe restore Scanner.sln`
 3. Run `msbuild Scanner.sln /p:configuration=Release`
 
-The release directory now contains everything needed to run the Hub .Net Binary Scanner.
+The `Scanner/bin/Release` directory now contains everything needed to run the Hub .Net Binary Scanner.
 
 ## Running
 ### Scan to Hub
