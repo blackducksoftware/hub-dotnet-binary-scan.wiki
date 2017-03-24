@@ -6,7 +6,19 @@ For more implementation details, see ["How it works"](How-it-works).
 We have tested the scanner on Windows on .Net 4.5.2 and on Mono version 4.8 on OSX.
 
 ## Building
-The executables can be built with Visual Studio 2017 on Windows and Mac and with `msbuild` from .Net SDK 4.6.2 or later.
+The executables can be built by opening `Scanner.sln` in Visual Studio 2017 on Windows and Mac, or with msbuild as described below
+
+### Without Visual Studio
+1. Download the [Visual Studio 2017 Build Tools](https://www.visualstudio.com/thank-you-downloading-visual-studio/?sku=BuildTools&rel=15).
+2. Run the Visual Studio 2017 Build Tools installer. Click on the "Individual Components" tab, and choose the following components:
+
+ * .NET Framework 4.6.1 SDK
+ * .NET Framework 4.6.1 Targeting Pack
+ * C# and Visual Basic Roslyn compilers
+
+![Component Selection Screenshot](https://s10.postimg.org/8k58v1wy1/VSBTInstall.jpg)
+
+
 
 ## Running
 ### Scan to Hub
