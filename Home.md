@@ -2,10 +2,10 @@ The Hub .Net Binary Scanner allows you to scan .Net executables and libraries in
 
 For more implementation details, see ["How it works"](How-it-works).
 
+Automated builds are [available on AppVeyor](https://ci.appveyor.com/project/yevster/hub-dotnet-binary-scan). For information on how to build the scanner on your own machine, see ["Building"](https://github.com/blackducksoftware/hub-dotnet-binary-scan/wiki/Building) 
+
 ## Supported Platforms
 We have tested the scanner on Windows on .Net 4.5.2 and on Mono version 4.8 on OSX.
-
-
 
 ## Running
 ### Scan to Hub
