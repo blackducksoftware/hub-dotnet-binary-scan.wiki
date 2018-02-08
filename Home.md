@@ -8,10 +8,14 @@ Automated builds are [available on AppVeyor](https://ci.appveyor.com/project/yev
 We have tested the scanner on Windows on .Net 4.5.2 and on Mono version 4.8 on OSX.
 
 ## Running
+
+### Help/Usage
+Run `scanner.exe` without any arguments to see the help/usage information.
+
 ### Scan to Hub
 To scan directly to a hub instance, you'll need to create a file named scanner.ini in the same directory as scanner.exe with the following content:
 ```
-url=http://myhubserver
+url=https://myhubserver
 username=myusername
 password=mypassword
 ```
@@ -29,5 +33,8 @@ The username and password lines may, for security reasons, be omitted. If any of
 ### Scan to File
 If the machine containing the application to be scanned cannot reach the hub due to network configuration or other issues, the scanner can produce a standard scanner JSON file that can be uploaded to the Hub via the UI. To produce a scanner file, run
 ```
-scanner.exe "C:\Program Files\MyApp\App.exe" scanResult.json
+scanner.exe "C:\Program Files\MyApp\App.exe" -o scanResult.json
 ```
+
+## Troubleshooting
+If SSL connectivity errors arise due to self-signed certificates on your Hub instance, you can use the `--ignoreSslErrors=true` argument to bypass certificate validation.
