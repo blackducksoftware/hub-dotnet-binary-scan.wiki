@@ -1,5 +1,7 @@
 The Hub .Net Binary Scanner allows you to scan .Net executables and libraries in their production environments for known vulnerabilities. It does not require access to source code, project files, or other metadata. A full installation of [Black Duck Hub](https://www.blackducksoftware.com/products/hub) is required to obtain the vulnerability report.
 
+**Note:** This scanner examines .NET assembly references only. It does not examine package manifests or source code. For best visibility into your open-source risks, use [hub-detect](https://github.com/blackducksoftware/hub-detect) as part of your continuous integration/delivery process. **Whenever source code is avaialable, use [Hub-Detect](https://github.com/blackducksoftware/hub-detect) to scan it.**
+
 For more implementation details, see ["How it works"](How-it-works).
 
 Automated builds are [available on AppVeyor](https://ci.appveyor.com/project/yevster/hub-dotnet-binary-scan). For information on how to build the scanner on your own machine, see ["Building"](https://github.com/blackducksoftware/hub-dotnet-binary-scan/wiki/Building) 
